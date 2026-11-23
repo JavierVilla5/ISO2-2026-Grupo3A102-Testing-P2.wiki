@@ -10,14 +10,17 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 | 23/11/2026 | `develop` as default branch; `main` and `develop` protected (pull request with one approval, no deletion or force push), and `feature/**` and `hotfix/**` protected against deletion and force push | Javier | — |
 | 23/11/2026 | Issues created: parents for Repo setup and for each step, with their sub-issues | Javier | [#5](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/5), [#6](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/6), [#7](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/7), [#8](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/8) |
 | 23/11/2026 | Rules, decisions Q1–Q7 and README merged into `develop` | Javier, approved by Adam | [#17](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/17) |
+| 23/11/2026 | Wiki published: [[Home]], [[Scholarships]], [[Planning]], [[Traceability]] and [[Test reports]] | Javier | [#10](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/10) |
+| 23/11/2026 | Wiki of this repository linked in *Testing Part* of the main repository | Javier | [Testing Part](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/wiki/Testing-Part) |
+| 23/11/2026 | GitHub Project with the board Todo, In Progress and Done, with all the issues; edit access for the group | Javier | [Project](https://github.com/users/JavierVilla5/projects/1) · [#18](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/18) |
+| 23/11/2026 | D-011 (issues in progress) merged into `develop`, approved by Adam | Javier, approved by Adam | [#19](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/19) |
 
 ## Pending
 
 | What | Who | Link |
 |---|---|---|
-| Accept the invitation to the repository (David, Rodrigo, Ismael and the lab instructor) | Each member | — |
-| Wiki: [[Home]], [[Scholarships]], [[Planning]], this page and [[Test reports]] | Javier | [#10](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/10) |
-| GitHub Project with the board | Javier | [#18](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/18) |
+| Accept the invitation to the repository (Ignacio, Rodrigo, David and Ismael) | Each member | — |
+| Agree the dates of [[Planning]] with Pair 3 and Pair 1 | Pair 2 | [Planning](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/wiki/Planning) |
 | Maven skeleton and CI | to agree | [#2](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/2) |
 | Domain and console | to agree | [#3](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/3), [#4](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/4) |
-| Link the wiki in *Testing Part* of the main repository | Javier | [Testing Part](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/wiki/Testing-Part) |
+| Final pull request `develop` → `main` | Javier | [#11](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/11) |
