@@ -14,6 +14,8 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 | 23/11/2026 | Wiki of this repository linked in *Testing Part* of the main repository | Javier | [Testing Part](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/wiki/Testing-Part) |
 | 23/11/2026 | GitHub Project with the board Todo, In Progress and Done, with all the issues; edit access for the group | Javier | [Project](https://github.com/users/JavierVilla5/projects/1) · [#18](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/18) |
 | 23/11/2026 | D-011 (issues in progress) merged into `develop`, approved by Adam | Javier, approved by Adam | [#19](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/19) |
+| 23/11/2026 | Maven skeleton and CI (T1): `pom.xml` with JUnit, Surefire and JaCoCo, `.gitignore`, packages and `maven.yml` | Javier, approved by Adam | [#20](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/20) · [#2](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/2) |
+| 23/11/2026 | Domain and scholarship rules (T2): `Student`, `Scholarship`, `ScholarshipSelector`, and Q8 | Adam, approved by Javier | [#21](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/21), [#22](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/22) · [#3](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/3) |
 
 ## Pending
 
@@ -21,6 +23,6 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 |---|---|---|
 | Accept the invitation to the repository (Ignacio, Rodrigo, David and Ismael) | Each member | — |
 | Agree the dates of [[Planning]] with Pair 3 and Pair 1 | Pair 2 | [Planning](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/wiki/Planning) |
-| Maven skeleton and CI | to agree | [#2](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/2) |
-| Domain and console | to agree | [#3](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/3), [#4](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/4) |
+| Console (T3): pull request waiting for review | Javier, review by Adam | [#25](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/25) · [#4](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/4) |
+| Rule 22 of `AGENTS.md`: open the pull request last | Javier | [#24](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/24) |
 | Final pull request `develop` → `main` | Javier | [#11](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/11) |
