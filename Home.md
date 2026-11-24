@@ -21,6 +21,7 @@ All the T2 issues of the team are in the main repository: [#155](https://github.
 | [[Scholarships]] | What this problem is about: inputs, rules and what each step delivers |
 | [[Planning]] | Plan to follow, tasks, dates and how we work |
 | [[Traceability]] | What has been done, when, by whom, and what is pending |
+| [[Time tracking]] | Real hours worked per task, step and member |
 | [[Test reports]] | Surefire and JaCoCo results of Step 3 (filled in by Pair 1) |
 
 **Next pair?** Pair 3 starts with the README section [For Pair 3](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2#for-pair-3--test-design-step-2); Pair 1 with [For Pair 1](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2#for-pair-1--junit-tests-step-3).
