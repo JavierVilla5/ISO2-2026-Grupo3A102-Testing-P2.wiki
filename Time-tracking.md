@@ -19,6 +19,7 @@ Real hours worked on Problem 2 (*Scholarships*, ET.02.03), recorded per task, st
 | 29/11/2026 | David Calzado Olmo | Step 2 – Test design | Test design of Pair 3 (TW.02.01), PDF and PICT check | [#29](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/29) | 2.50 *(approx.)* |
 | 29/11/2026 | Denis-Alexandru Ionescu Telibasa | Step 2 – Test design | Follow-up of the Step 2 work of Pair 3 | [#29](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/29) | 0.50 *(approx.)* |
 | 29/11/2026 | Rodrigo Muñoz Martín | Step 2 – Test design | Follow-up of the Step 2 work of Pair 3 | [#29](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/29) | 0.50 *(approx.)* |
+| 29/11/2026 | Ignacio Romero Torres | Step 3 – JUnit tests | The 115 JUnit tests of the PDF, the coverage check, the plan and [[Test reports]] | [#15](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/15), [#16](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/16) · [#31](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/31) | 2.00 *(approx.)* |
 
 ## Summary by step
 
@@ -26,8 +27,8 @@ Real hours worked on Problem 2 (*Scholarships*, ET.02.03), recorded per task, st
 |---|---|---|
 | Step 1 – Program | Pair 2 (Adam, Javier) | 12.00 |
 | Step 2 – Test design | Pair 3 (Denis, Rodrigo, David) | 3.50 |
-| Step 3 – JUnit tests | Pair 1 (Marcos, Ignacio) | 0.00 |
-| **Total** | | **15.50** |
+| Step 3 – JUnit tests | Pair 1 (Marcos, Ignacio) | 2.00 |
+| **Total** | | **17.50** |
 
 ## Summary by member
 
@@ -39,5 +40,5 @@ Real hours worked on Problem 2 (*Scholarships*, ET.02.03), recorded per task, st
 | Rodrigo Muñoz Martín | Pair 3 | — | 0.50 | — | 0.50 |
 | David Calzado Olmo | Pair 3 | — | 2.50 | — | 2.50 |
 | Marcos Loro Carrasco | Pair 1 | — | — | 0.00 | 0.00 |
-| Ignacio Romero Torres | Pair 1 | — | — | 0.00 | 0.00 |
-| **Total** | | **12.00** | **3.50** | **0.00** | **15.50** |
+| Ignacio Romero Torres | Pair 1 | — | — | 2.00 | 2.00 |
+| **Total** | | **12.00** | **3.50** | **2.00** | **17.50** |
