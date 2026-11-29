@@ -25,7 +25,6 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 
 | What | Who | Link |
 |---|---|---|
-| Accept the invitation to the repository (Ignacio, Rodrigo, David and Ismael) | Each member | — |
+| Accept the invitation to the repository | Rodrigo | — |
 | Agree the dates of [[Planning]] with Pair 3 and Pair 1 | Pair 2 | [Planning](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/wiki/Planning) |
-| Update of the documentation (#155 of the main repository): D-012 SOLID, D-013 and rule 23 reminder, pull request waiting to be opened and approved | Javier, review by Adam | [#27](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/27) |
 | Final pull request `develop` → `main` | Javier | [#11](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/11) |
