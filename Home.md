@@ -9,7 +9,7 @@ Main repository of the team: [2026-ISO2-3A1.02](https://github.com/igrt08-uclm/2
 | Step | Subgroup | Members | Issue | Result |
 |---|---|---|---|---|
 | Step 1 – Program | Pair 2 | Adam Gouram El Bouhali, Javier Villanueva Crespo | [#159](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/159) | Code on `develop` *(pending)* |
-| Step 2 – Test design | Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo | [#160](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/160) | PDF `ISO2-2026-Grupo3A102-Testing-P2.pdf` *(pending)* |
+| Step 2 – Test design | Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo | [#160](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/160) | PDF [ISO2-2026-Grupo3A102-Testing-P2.pdf](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/blob/feature/test-design/ISO2-2026-Grupo3A102-Testing-P2.pdf) (pull request [#29](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/29), pending approval) |
 | Step 3 – JUnit tests | Pair 1 | Marcos Loro Carrasco, Ignacio Romero Torres | [#161](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/161) | Surefire and JaCoCo reports in this wiki *(pending)* |
 
 All the T2 issues of the team are in the main repository: [#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155) and its sub-issues.
