@@ -22,7 +22,7 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 | 29/11/2026 | Step 2: test design (`TW.02.01-test-design.md` and [ISO2-2026-Grupo3A102-Testing-P2.pdf](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/blob/develop/ISO2-2026-Grupo3A102-Testing-P2.pdf), 115 cases); merged into `develop`, approved and merged by Ignacio | Pair 3 (Denis, Rodrigo, David) | [#29](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/29) · [#7](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/7) |
 | 24/11/2026 | Documentation update (D-012, D-013 and rule 23) merged into `develop` | Javier, approved by Adam | [#28](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/28) · [#27](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/27) |
 | 24/11/2026 | Step 1 finished: program on `develop`, handed to Pair 3 | Pair 2 | [#159](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/159) |
-| 29/11/2026 | Step 3: JUnit tests of the 115 cases of TW.02.01, coverage check at 80 % with `haltOnFailure`, plan `T5` and [[Test reports]] (pull request open, pending the approval of Marcos) | Pair 1 (Ignacio) | [#31](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/31) · [#15](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/15), [#16](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/16), [#8](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/8) |
+| 29/11/2026 | Step 3: JUnit tests of the 115 cases of TW.02.01, coverage check at 80 % with `haltOnFailure`, plan `T5` and [[Test reports]]; merged into `develop`, approved and merged by Marcos | Pair 1 (Ignacio, Marcos) | [#31](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/31) · [#15](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/15), [#16](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/16), [#8](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/8), [#161](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/161) |
 
 ## Pending
 
@@ -30,5 +30,4 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 |---|---|---|
 | Accept the invitation to the repository | Rodrigo | — |
 | Agree the dates of [[Planning]] with Pair 3 and Pair 1 | Pair 2 | [Planning](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/wiki/Planning) |
-| Approve and merge the pull request of Step 3 | Marcos | [Pull requests](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pulls) |
 | Final pull request `develop` → `main` | Javier | [#11](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/11) |
