@@ -20,6 +20,8 @@ What has been done in Problem 2 (Scholarships), with its date and where to find 
 | 23/11/2026 | Rule 22 of `AGENTS.md`: open the pull request last | Javier, approved by Adam | [#26](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/26) · [#24](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/24) |
 | 24/11/2026 | Wiki page [[Time tracking]], same layout as Problem 1, requested by Pair 1 in the main repository | Javier | [#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155) · [#27](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/27) |
 | 29/11/2026 | Step 2: test design (`TW.02.01-test-design.md` and [ISO2-2026-Grupo3A102-Testing-P2.pdf](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/blob/develop/ISO2-2026-Grupo3A102-Testing-P2.pdf), 115 cases); merged into `develop`, approved and merged by Ignacio | Pair 3 (Denis, Rodrigo, David) | [#29](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/29) · [#7](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/7) |
+| 24/11/2026 | Documentation update (D-012, D-013 and rule 23) merged into `develop` | Javier, approved by Adam | [#28](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/pull/28) · [#27](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/issues/27) |
+| 24/11/2026 | Step 1 finished: program on `develop`, handed to Pair 3 | Pair 2 | [#159](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/159) |
 
 ## Pending
 
