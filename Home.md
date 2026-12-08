@@ -26,7 +26,8 @@ All AI tools used are cloud-hosted services, so their quantization is **not disc
 
 | Step | Member | Tool | Model(s) | Quantization | Purpose |
 |---|---|---|---|---|---|
-| Step 1 – Program | Adam Gouram (`AdamGouram`), Javier Villanueva (`JavierVilla5`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5) | Not disclosed | Implementing the Scholarships evaluation logic and CLI |
+| Step 1 – Program | Adam Gouram (`AdamGouram`) | Claude Code, Codex, Antigravity | Cloud Claude (Opus 5.5 / Sonnet 5.5); GPT-6.2-sol (Codex); Gemini 4 Neon (Antigravity) | Not disclosed | Implementing the Scholarships evaluation logic and CLI |
+| Step 1 – Program | Javier Villanueva (`JavierVilla5`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5) | Not disclosed | Implementing the Scholarships evaluation logic and CLI |
 | Step 2 – Test design | Denis Ionescu (`DenisIonescu`), Rodrigo Muñoz (`RodrigoMunozMartin`), David Calzado (`DavidCOAlmagro`) | Claude Code | Cloud Claude (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | Designing equivalence classes, boundary values, PICT/MC/DC tables, and PDF |
 | Step 3 – JUnit tests | Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity | Cloud Gemini (Gemini 4 Neon / Hydrogen) | Not disclosed | Generating JUnit tests for TC-001 to TC-115 |
 | Step 3 – JUnit tests | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; DeepSeek via `freellmapi` | DeepSeek (free API via `freellmapi`) | Not disclosed | Manual JUnit test writing/review and occasional checks |
